@@ -1,0 +1,15 @@
+   43  clear
+   44  ls
+   45  cd class_activity2/
+   46  ls
+   47  nano forkchild.c 
+   48  gcc -o forkchild forkchild.c 
+   49  ./forkchild 
+   50  ./forkchild
+   51  clear
+   52  history tail -15 > command_used_forkchild.txt
+   53  history || tail -15 > command_used_forkchild.txt
+   54  ls
+   55  cat command_used_forkchild.txt 
+   56  history head 40-51 > command_used_forkchild.txt 
+   57  history | tail -n 15 > command_used_forkchild.txt 

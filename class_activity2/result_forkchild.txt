@@ -1,0 +1,5 @@
+command_used_forkchild.txt
+forkchild
+forkchild.c
+result_forkchild.txt
+Child Complete
